@@ -1,0 +1,29 @@
+[
+  {
+    "title": "FPGA Digital Lock",
+    "category": "FPGA",
+    "kind": "lock",
+    "url": "https://github.com/Sulav-Neupane/FPGA_DIGITAL_LOCK",
+    "description": "A Verilog access controller with password entry, failed-attempt tracking, and timed lockout.",
+    "tags": ["Verilog", "FSM"],
+    "detail": "The controller compares a 4-bit entry against a stored password. A failed entry increments the attempt counter once. After three failed attempts, the state machine enters lockout until the recovery timer expires."
+  },
+  {
+    "title": "Habits and Health:What U.S. Counties Tell Us",
+    "category": "Data Science",
+    "kind": "health",
+    "url": "https://github.com/Sulav-Neupane/data_science_final_project",
+    "description": "Exploring how health behaviors relate to chronic conditions across 2,956 U.S. counties.",
+    "tags": ["Python", "Pandas", "Matplotlib", "Seaborn"],
+    "detail": "I am using the CDC PLACES: Local Data for Better Health, County Data, 2025 release. The dataset contains model-based estimates of adult health behaviors and outcomes. Each raw row represents one health measure for a location and prevalence type, rather than an individual person."
+  },
+  {
+    "title": "Pipelined FIR Filter",
+    "category": "FPGA",
+    "kind": "fir",
+    "url": "",
+    "description": "A signed multiply–accumulate pipeline for filtering a stream of digital samples.",
+    "tags": ["Verilog", "DSP"],
+    "detail": "I’m working with 8-bit signed samples and coefficients. The project is a starting point for my research question: how quickly can a corrupted FIR pipeline recover, and how much hardware does recovery require?"
+  }
+]

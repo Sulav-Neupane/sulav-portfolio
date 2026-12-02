@@ -1,0 +1,624 @@
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 20px;
+}
+body {
+  margin: 0;
+  background: #f7f7f2;
+  color: #202623;
+  font:
+    16px/1.55 "Inter",
+    "Arial",
+    sans-serif;
+}
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+button,
+a {
+  touch-action: manipulation;
+}
+button {
+  cursor: pointer;
+}
+a {
+  color: inherit;
+}
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid #ba7922;
+  outline-offset: 4px;
+}
+.wrap {
+  width: min(1240px, 88%);
+  margin: auto;
+}
+header,
+.hero {
+  background: #191f1c;
+  color: #f3f3e9;
+}
+.nav,
+.brand,
+nav,
+.gh,
+.eyebrow,
+.scopeHead,
+.scopeFoot,
+.channels,
+.channels span,
+.workHead,
+.filters,
+.cardBottom,
+footer,
+.manage {
+  display: flex;
+  align-items: center;
+}
+.nav {
+  height: 70px;
+  justify-content: space-between;
+}
+.brand {
+  text-decoration: none;
+  font-weight: 720;
+  font-size: 18px;
+  letter-spacing: -0.6px;
+  gap: 12px;
+}
+.brand b {
+  background: #efbb65;
+  color: #17221c;
+  border-radius: 5px;
+  width: 32px;
+  height: 32px;
+  padding: 4px;
+}
+.brand svg,
+.gh svg {
+  width: 100%;
+  height: 100%;
+}
+nav {
+  gap: 32px;
+}
+nav a,
+.aboutLink,
+footer a {
+  font-size: 14px;
+  text-decoration: none;
+}
+nav a:hover,
+.aboutLink:hover,
+footer a:hover {
+  text-decoration: underline;
+}
+.gh {
+  gap: 10px;
+  border-left: 1px solid #505852;
+  padding-left: 28px;
+}
+.gh svg {
+  width: 16px;
+  height: 16px;
+}
+.hero {
+  border-top: 1px solid #384039;
+  background-image: radial-gradient(#87918427 0.72px, transparent 0.85px);
+  background-size: 16px 16px;
+}
+.heroInner {
+  display: grid;
+  grid-template-columns: 1.16fr 1fr;
+  gap: 7%;
+  align-items: center;
+  padding: 62px 0 68px;
+}
+.eyebrow,
+.scopeHead,
+.scopeFoot,
+.cat,
+.channels,
+.cardBottom span,
+footer {
+  font-family: "IBM Plex Mono", "Courier New", monospace;
+}
+.eyebrow {
+  font-size: 12px;
+  letter-spacing: 1.75px;
+  font-weight: bold;
+  color: #ecc38b;
+  gap: 10px;
+}
+.eyebrow i {
+  width: 24px;
+  height: 2px;
+  background: #dcaa5e;
+}
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+h1,
+h2,
+h3 {
+  line-height: 1.05;
+}
+h1 {
+  font-size: clamp(48px, 5.6vw, 86px);
+  letter-spacing: -0.074em;
+  margin: 19px 0 18px;
+}
+h1 span,
+h2 span {
+  color: #cc9147;
+}
+.intro {
+  color: #c6cdc6;
+  font-size: clamp(16px, 1.35vw, 20px);
+  max-width: 490px;
+  line-height: 1.55;
+  margin-bottom: 25px;
+}
+.primary,
+.admin form button {
+  display: inline-block;
+  background: #efba64;
+  color: #20241d;
+  border: 0;
+  border-radius: 4px;
+  padding: 11px 19px;
+  text-decoration: none;
+  font-weight: 650;
+  font-size: 14px;
+}
+.primary:hover,
+.admin form button:hover {
+  background: #ffce82;
+}
+.aboutLink {
+  margin-left: 23px;
+  border-bottom: 1px solid #777e72;
+  padding-bottom: 3px;
+}
+.scope {
+  background: #242c27;
+  border: 1px solid #4a554c;
+  border-radius: 9px;
+  padding: 0 17px;
+  box-shadow:
+    0 7px 0 -4px #111713,
+    0 12px 25px #0002;
+}
+.scopeHead,
+.scopeFoot {
+  justify-content: space-between;
+  font-size: 12px;
+  letter-spacing: 1px;
+  color: #d0d5c9;
+}
+.scopeHead {
+  height: 46px;
+  font-weight: bold;
+}
+.scopeModel,
+.scopeFoot > span {
+  color: #acb4a9;
+}
+.led {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  display: inline-block;
+  background: #e8bd69;
+  margin-right: 9px;
+}
+.led.off {
+  background: #859086;
+}
+.screen {
+  background: #141b17;
+  border: 1px solid #475147;
+  border-radius: 3px;
+  overflow: hidden;
+  padding: 0;
+}
+.screen svg {
+  display: block;
+  width: 100%;
+  height: clamp(126px, 11vw, 166px);
+}
+.channels {
+  gap: 18px;
+  color: #cbd1c7;
+  font-size: 12px;
+  padding: 9px 1px;
+}
+.channels span {
+  gap: 6px;
+}
+.channels i {
+  width: 11px;
+  height: 2px;
+  background: #efba64;
+}
+.channels span:nth-child(2) i {
+  background: #77ae98;
+}
+.channels button {
+  margin-left: auto;
+  background: none;
+  border: 0;
+  color: #c5cdc4;
+  font: inherit;
+  padding: 4px;
+}
+.scopeFoot {
+  border-top: 1px solid #434d44;
+  height: 45px;
+}
+.scope button:hover {
+  color: white;
+}
+.scopeFoot button {
+  background: #303a32;
+  border: 1px solid #505c50;
+  border-radius: 4px;
+  color: #e5e8dd;
+  padding: 3px 10px;
+  font: 12px/1.5 monospace;
+}
+.work {
+  padding: 45px 0 58px;
+}
+.eyebrow.dark {
+  color: #637266;
+}
+.workHead {
+  justify-content: space-between;
+  gap: 22px;
+  margin: 10px 0 23px;
+}
+h2 {
+  font-size: clamp(32px, 3.4vw, 52px);
+  letter-spacing: -0.06em;
+}
+.filters {
+  gap: 3px;
+  border: 1px solid #d2d6cc;
+  background: #eceee6;
+  border-radius: 5px;
+  padding: 3px;
+}
+.filters button {
+  border: 0;
+  background: transparent;
+  border-radius: 3px;
+  padding: 5px 12px;
+  font-size: 14px;
+  color: #434c42;
+}
+.filters button[aria-pressed="true"] {
+  background: #2c362e;
+  color: #fff;
+}
+.filters small {
+  padding-left: 7px;
+  font: 12px monospace;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  text-align: left;
+  border: 1px solid #d1d6cb;
+  border-radius: 7px;
+  background: #fff;
+  color: inherit;
+  padding: 0;
+  transition:
+    transform 0.2s,
+    border-color 0.2s,
+    box-shadow 0.2s;
+}
+.card:hover {
+  transform: translateY(-3px);
+  border-color: #919e8f;
+  box-shadow: 0 6px 16px #20302010;
+}
+.art {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2.27;
+  display: block;
+}
+.lock {
+  background: #283a30;
+  color: #c0d4a5;
+}
+.health {
+  background: #263d40;
+  color: #c3d9ce;
+}
+.fir {
+  background: #353039;
+  color: #c9b5c8;
+}
+.repo {
+  background: #303a35;
+  color: #ccc8a4;
+}
+.cardBody {
+  padding: 20px 21px 15px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  width: 100%;
+}
+.cat {
+  font-size: 12px;
+  letter-spacing: 1.1px;
+  color: #566658;
+  font-weight: 650;
+}
+.card h3 {
+  font-size: clamp(21px, 1.9vw, 28px);
+  letter-spacing: -0.045em;
+  margin: 9px 0;
+}
+.card p,
+.detail p {
+  color: #596158;
+  line-height: 1.5;
+}
+.cardBottom {
+  justify-content: space-between;
+  margin-top: auto;
+  padding-top: 18px;
+}
+.cardBottom span {
+  display: inline-block;
+  background: #eff1eb;
+  color: #485648;
+  border: 1px solid #dde2d7;
+  border-radius: 3px;
+  font-size: 12px;
+  padding: 1px 6px;
+  margin-right: 5px;
+}
+.cardBottom b {
+  font-size: 20px;
+  font-weight: 400;
+  color: #4b5b4c;
+}
+.about {
+  padding: 48px 0;
+  background: #ecefe7;
+  border-block: 1px solid #d5dacd;
+}
+.aboutInner {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 7%;
+}
+.about h2 {
+  margin: 12px 0;
+}
+.about p {
+  margin-bottom: 13px;
+  max-width: 650px;
+}
+.about a {
+  font-size: 14px;
+}
+footer {
+  justify-content: space-between;
+  height: 70px;
+  font-size: 13px;
+}
+dialog {
+  border: 1px solid #899485;
+  border-radius: 8px;
+  padding: 0;
+  width: min(490px, calc(100% - 30px));
+  color: #202623;
+  background: #fcfcf6;
+}
+dialog::backdrop {
+  background: #122019ad;
+}
+dialog article {
+  position: relative;
+}
+.close {
+  position: absolute;
+  right: 12px;
+  top: 12px;
+  background: #f7f7f2;
+  color: #222;
+  border: 0;
+  border-radius: 50%;
+  font-size: 23px;
+  width: 32px;
+  height: 32px;
+  line-height: 1;
+}
+.detail {
+  padding: 24px;
+}
+.detail h2 {
+  font-size: 34px;
+  margin: 8px 0 14px;
+}
+.detail .primary {
+  margin-top: 20px;
+}
+.admin {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 24px;
+}
+.admin h1 {
+  font-size: 50px;
+}
+.admin form {
+  display: grid;
+  gap: 16px;
+  background: white;
+  border: 1px solid #d1d6cb;
+  border-radius: 6px;
+  padding: 24px;
+  margin: 24px 0;
+}
+.admin label {
+  display: grid;
+  gap: 5px;
+}
+.admin input,
+.admin select,
+.admin textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #768375;
+  border-radius: 4px;
+  background: #fcfcfa;
+}
+.admin h2 {
+  font-size: 28px;
+  margin: 25px 0 10px;
+}
+.manage {
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #ccc;
+}
+.manage button {
+  background: none;
+  border: 1px solid #999;
+  border-radius: 3px;
+}
+.admin button:disabled {
+  opacity: 0.6;
+}
+@media (max-width: 850px) {
+  .wrap {
+    width: 91%;
+  }
+  .heroInner {
+    gap: 4%;
+    padding: 44px 0;
+  }
+  .cards {
+    gap: 12px;
+  }
+  .cardBody {
+    padding: 15px;
+  }
+  .filters button {
+    padding: 5px 8px;
+  }
+}
+@media (max-width: 700px) {
+  .nav {
+    height: 60px;
+  }
+  nav {
+    gap: 14px;
+  }
+  .gh {
+    padding-left: 12px;
+  }
+  .brand {
+    font-size: 16px;
+    gap: 7px;
+  }
+  .brand b {
+    width: 27px;
+    height: 27px;
+  }
+  .heroInner {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 35px 0;
+  }
+  .intro {
+    max-width: 480px;
+  }
+  h1 {
+    font-size: clamp(49px, 10vw, 70px);
+  }
+  .scope {
+    max-width: 520px;
+    width: 100%;
+  }
+  .screen svg {
+    height: 135px;
+  }
+  .work {
+    padding: 32px 0;
+  }
+  .workHead {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .cards {
+    grid-template-columns: 1fr;
+  }
+  .cardBody {
+    padding: 18px;
+  }
+  .art {
+    aspect-ratio: 2.55;
+  }
+  .aboutInner {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+  .about {
+    padding: 30px 0;
+  }
+}
+@media (max-width: 370px) {
+  .gh svg {
+    display: none;
+  }
+  .gh {
+    padding-left: 0;
+    border: 0;
+  }
+  nav {
+    gap: 10px;
+  }
+  .brand {
+    font-size: 14px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .card {
+    transition: none;
+  }
+}
+.art.cover {object-fit:cover; object-position:center;}
+dialog .art.cover {aspect-ratio:auto;max-height:55vh;object-fit:contain;background:#202622;}
+.socialLinks {display:flex;flex-wrap:wrap;gap:18px;}
+.admin .currentCover {width:min(100%,320px);height:auto;}
+.admin .inlineCheck {width:auto;}
+.manage button+button {margin-left:8px;}
+.admin fieldset {min-width:0;display:grid;gap:12px;border:1px solid #bbc5ba;border-radius:5px;}

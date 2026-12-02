@@ -1,0 +1,9 @@
+{
+  "name": "Sulav Neupane",
+  "github": "https://github.com/Sulav-Neupane",
+  "intro": "I’m a computer engineering student at Howard University working on FPGA design, digital signal processing, and data science.",
+  "about": [
+    "I’m Sulav, a first-year computer engineering student from Nepal studying at Howard University in Washington, DC.",
+    "I use Verilog to build and test digital circuits. Right now I’m exploring how an FPGA filter can recover from a fault within a fixed deadline, using less hardware than full triplication. I’m also interested in CPU and GPU design and verification."
+  ]
+}
