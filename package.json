@@ -8,10 +8,13 @@
   },
   "scripts": {
     "build": "node scripts/build.mjs",
-    "start": "node --env-file-if-exists=.env server.mjs",
+    "start": "node --env-file-if-exists=.env --env-file-if-exists=.env.local server.mjs",
     "dev": "npm run build && npm start"
   },
   "dependencies": {
+    "@neon/config": "^1.14.14",
+    "@neon/env": "^2.1.17",
+    "pg": "^8.23.1",
     "react": "19.2.6",
     "react-dom": "19.2.6"
   },

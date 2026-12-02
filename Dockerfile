@@ -11,7 +11,8 @@ FROM node:24-bookworm-slim
 WORKDIR /app
 COPY --from=build /app/dist ./dist
 COPY content ./content
-COPY server.mjs ./
+COPY server.mjs database.mjs ./
+COPY --from=build /app/node_modules ./node_modules
 RUN mkdir data && chown node:node data
 USER node
 ENV HOST=0.0.0.0 PORT=3000 DATA_DIR=/app/data
